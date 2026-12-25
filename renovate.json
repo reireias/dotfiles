@@ -1,7 +1,8 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended"
+    "config:recommended",
+    "helpers:pinGitHubActionDigests"
   ],
   "enabledManagers": [
     "mise",
@@ -9,5 +10,5 @@
     "ansible-galaxy",
     "github-actions"
   ],
-  "minimumReleaseAge": "3 days"
+  "minimumReleaseAge": "7 days"
 }
